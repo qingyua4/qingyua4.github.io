@@ -1,0 +1,64 @@
+Your Turn
+Qingyuan Bai · 44 seconds
+
+Spoken transcript
+
+00:00.260–00:02.530
+Imagine walking onto a basketball court
+
+00:02.540–00:05.340
+where everyone already knows each other.
+
+00:05.760–00:09.950
+You want to play, but you do not know when to join.
+
+00:10.620–00:14.200
+A similar feeling can happen in an online team game.
+
+00:14.680–00:18.450
+You are part of the team, but you may not feel welcome.
+
+00:19.080–00:22.160
+This is the question behind my capstone idea.
+
+00:22.920–00:26.430
+How can an interactive website help us explore
+
+00:26.500–00:28.900
+what makes people feel included?
+
+00:29.440–00:31.490
+My working title is Your Turn.
+
+00:31.680–00:34.180
+They could leave a kind message
+
+00:34.210–00:36.120
+or a simple visual mark.
+
+00:36.840–00:40.390
+Their responses would become part of a shared artwork,
+
+00:40.480–00:42.810
+with no leaderboard.
+
+Visual description
+
+00:00–00:10
+Two cropped photographs from Qingyuan’s field research at PW Basketball Gym in Shenzhen. A player holds a ball beside a practice cone. At the sideline, a basketball rests behind a row of sneakers.
+
+00:10–00:19
+The browser opens on “A quiet lobby,” a fictional scene about a new player entering a team’s voice channel.
+
+00:19–00:24
+An October proposal slide outlines three actions: read a story, leave a response and build something together.
+
+00:24–00:37
+The browser returns to “Waiting on the sideline.” The visitor selects “Invite in” and types “Want to play with us? We’ve got next.”
+
+00:37–00:44
+The visitor places their mark. A new gold star appears on the court. Selecting it reveals the invitation below the drawing.
+
+Audio source
+
+Qingyuan Bai’s October 2026 project pitch, excerpts 00:00.00–00:31.52 and 00:44.72–00:56.05. Original speaking pace and voice.
