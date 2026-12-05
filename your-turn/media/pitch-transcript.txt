@@ -1,0 +1,15 @@
+YOUR TURN — EDITED ORIGINAL-VOICE PITCH
+Duration: 1 minute 29.90 seconds
+Qingyuan Bai
+
+[00:00.00–00:31.52]
+Imagine walking onto a basketball court where everyone already knows each other. You want to play, but you do not know when to join. A similar feeling can happen in an online team game. You are part of the team, but you may not feel welcome. This is the question behind my capstone idea: how can an interactive website help us explore what makes people feel included? My working title is Your Turn.
+
+[00:31.52–00:56.05]
+For Your Turn, I will begin with basketball and online team games. Visitors would read short stories about joining a group, shared with the writers’ permission. They could leave a kind message or a simple visual mark. Their responses would become part of a shared artwork, with no leaderboard.
+
+[00:56.05–01:00.70]
+People could join through a link without downloading an app.
+
+[01:00.70–01:29.90]
+My next step would be to build a small test version and ask people whether it is clear and comfortable to use. I would also ask whether they felt anyone noticed their response. A website cannot solve loneliness on its own. My goal is smaller: to explore what makes joining a group feel like being welcomed into it. Thank you for listening.
