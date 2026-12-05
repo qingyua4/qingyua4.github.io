@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f0f8fc">
+  <title>October design study · Your Turn</title>
+  <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="../workspace.css">
+  <script src="study.js" defer></script>
+  <script src="../workspace.js" defer></script>
+</head>
+<body class="yt-workspace">
+  <a class="study-skip" href="#main">Skip to study</a>
+  <div id="workspace-nav" data-base="../" data-current="study"></div>
+  <main id="main" class="study-page" tabindex="-1">
+    <header class="study-heading">
+      <div>
+        <p class="study-context"><a href="../index.html">Your Turn</a><span aria-hidden="true"> / </span><a href="../field-notes.html#process">Process</a></p>
+        <h1>October design study</h1>
+        <p>Before the welcome court, a visitor could leave a few words or a shape.</p>
+      </div>
+      <a class="pill-link secondary-link" href="../field-notes.html#process">Back to field notes <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="study-grid">
+      <section class="study-card try-card" aria-labelledby="study-title">
+        <div class="card-heading">
+          <p class="kind"><span aria-hidden="true"></span> Retrospective reconstruction</p>
+          <h2 id="study-title">Step through the sketch</h2>
+          <p>Try the three steps from Qingyuan Bai’s October plan and spoken pitch. Your response stays in this preview.</p>
+        </div>
+        <noscript><p>The original diagram shows all three steps. Enable JavaScript to try the reconstruction.</p></noscript>
+        <div id="demo" hidden>
+          <ol class="track" aria-label="Steps in the sketch">
+            <li aria-current="step">Read</li><li>Respond</li><li>Preview</li>
+          </ol>
+          <section id="read" class="paper" aria-labelledby="read-title">
+            <h3 id="read-title" tabindex="-1">Arriving at the court</h3>
+            <blockquote>“Imagine walking onto a basketball court where everyone already knows each other. You want to play, but you do not know when to join.”</blockquote>
+            <p class="credit">Qingyuan Bai · Original pitch</p>
+            <button type="button" id="begin" class="action">Choose a response <span aria-hidden="true">→</span></button>
+          </section>
+          <section id="respond" class="paper" aria-labelledby="response-title" hidden>
+            <h3 id="response-title" tabindex="-1">What would you leave?</h3>
+            <form id="response-form">
+              <fieldset class="mode">
+                <legend>Response type</legend>
+                <label><input type="radio" name="mode" value="visual" checked> A visual mark</label>
+                <label><input type="radio" name="mode" value="written"> A kind message</label>
+              </fieldset>
+              <div id="visual">
+                <div class="selectors">
+                  <label>Shape<select name="shape"><option value="circle">Circle</option><option value="square">Square</option><option value="triangle">Triangle</option></select></label>
+                  <label>Color<select name="color"><option value="clay">Clay red</option><option value="pine">Pine green</option><option value="ochre">Golden ochre</option></select></label>
+                </div>
+              </div>
+              <div id="written" hidden>
+                <label for="note">Write a welcome</label>
+                <textarea id="note" name="note" rows="3" maxlength="160" placeholder="What could you say to make room?"></textarea>
+              </div>
+              <div class="actions"><button type="submit" class="action">Preview my response <span aria-hidden="true">→</span></button><button class="action quiet" id="back" type="button">Back</button></div>
+            </form>
+          </section>
+          <section id="preview" class="paper" aria-labelledby="preview-title" hidden>
+            <h3 id="preview-title" tabindex="-1">Your contribution in context</h3>
+            <div class="drawing" role="img" id="drawing" aria-label="Sketch of example marks with your contribution outlined">
+              <span class="mark circle clay a"></span><span class="mark square pine b"></span><span class="mark triangle ochre c"></span><span class="mark square clay d"></span><span class="mark circle pine e"></span>
+              <span class="your-slot"><span class="mark circle clay" id="your-mark"></span></span>
+            </div>
+            <p id="preview-summary"></p>
+            <p id="message-display" hidden></p>
+            <p class="credit">The outline identifies your preview among five example marks. The October plan called for reviewing messages before adding them to a public composition.</p>
+            <div class="actions"><button id="edit" class="action" type="button">Edit my response</button><button class="action quiet" id="reset" type="button">Start again</button></div>
+          </section>
+        </div>
+      </section>
+      <aside class="study-card archive" aria-labelledby="archive-title">
+        <div class="archive-heading"><p class="kind source-kind"><span aria-hidden="true"></span> Project archive · October 28, 2026</p><h2 id="archive-title">The original flow</h2></div>
+        <figure>
+          <a class="diagram" href="../media/visitor-flow.png">
+            <img src="../media/visitor-flow-mobile.webp" width="590" height="834" alt="Three steps from the original plan. Read a basketball or gaming story, write a kind message or pick a color and shape, then preview the mark and see approved contributions together.">
+          </a>
+          <figcaption><a href="../media/visitor-flow.png">View the full horizontal diagram <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+        <a class="document-link" href="october-project-plan.pdf"><strong>October project plan</strong><span>2-page PDF <i aria-hidden="true">↗</i></span></a>
+      </aside>
+      <section class="study-card change" aria-labelledby="change-title">
+        <div><p class="kind"><span aria-hidden="true"></span> Design iteration</p><h2 id="change-title">Giving a shape a meaning</h2></div>
+        <div><p>The October plan let visitors choose a color and a shape. In the finished prototype, saying hello, inviting someone in and making room each leave a different mark. Select one to read the welcome behind it.</p>
+        <a class="pill-link lime-link" href="../prototype/index.html">Try the finished prototype <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+  </main>
+</body></html>
