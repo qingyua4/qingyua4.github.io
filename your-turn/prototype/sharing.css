@@ -1,0 +1,24 @@
+#invitation {
+  margin-top: 1.4rem;
+  padding: 1.15rem;
+  background: #f1f6d7;
+  border: 1px solid #c7d894;
+  border-radius: 1.3rem;
+}
+.invitation-heading { display: flex; align-items: center; gap: .8rem; }
+.invitation-heading .kicker { color: #526527; margin-bottom: .2rem; }
+.invitation-heading h2 { font-size: 1.5rem; font-weight: 600; letter-spacing: -.04em; line-height: 1.15; }
+#invitation-icon { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; flex: none; background: #102e46; color: #ffe09b; border: 2px dashed #daebf1; border-radius: 50%; }
+#invitation-icon svg { width: 1.65rem; height: 1.65rem; }
+#invitation-icon[data-type="room"] { color: #ffc2d3; }
+#invitation-icon[data-type="wave"] { color: #95e5c0; }
+#invitation-description,#invalid-invitation { font-size: .94rem; line-height: 1.5; margin: .8rem 0; color: #35432a; }
+#invalid-invitation { padding: .9rem 1rem; background: #fff2d2; border-radius: 1rem; color: #523b0c; }
+#invitation button,.share-action { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 10rem; min-height: 2.75rem; padding: .6rem 1.1rem; background: #172322; color: #fff; font-size: .9rem; font-weight: 600; }
+#sharing { margin: .6rem clamp(1.1rem,2vw,1.8rem) 1rem; padding: .95rem 1.05rem; border: 1px solid #dbe6ec; border-radius: 1.15rem; background: #f0f7fa; }
+#sharing p { margin: 0 0 .65rem; color: #3c5460; font-size: .88rem; line-height: 1.5; }
+#sharing .copy-status { margin: .4rem 0 0; color: #274454; }
+#sharing .copy-status:empty { margin: 0; }
+.share-fallback { display: block; margin-top: .7rem; font-size: .86rem; font-weight: 600; }
+.share-fallback input { display: block; color: var(--court-ink); background: #fff; width: 100%; min-height: 2.75rem; border: 1px solid #abbfc9; border-radius: .8rem; padding: .5rem .7rem; margin-top: .35rem; font-size: 1rem; font-weight: 400; }
+.inspection button,#sharing input,.share-action { touch-action: manipulation; }
