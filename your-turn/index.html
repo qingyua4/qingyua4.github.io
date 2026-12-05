@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Your Turn — Qingyuan Bai</title>
+  <meta name="description" content="A pickup game in Shenzhen, six playable scenes, and a question about who feels welcome. A media arts capstone by Qingyuan Bai.">
+  <meta property="og:title" content="Your Turn — Qingyuan Bai">
+  <meta property="og:description" content="At a pickup game, who tells the new player it’s their turn? Explore the interactive project, short film and original field notes.">
+  <meta property="og:image" content="https://qingyua4.github.io/your-turn/media/home-court-wide.webp">
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="courtside.css">
+  <link rel="stylesheet" href="home.css">
+  <script defer src="prototype/court-data.js"></script>
+  <script defer src="workspace.js"></script>
+  <script defer src="courtside.js"></script>
+  <script defer src="home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to project</a>
+  <header class="site-head">
+    <div class="wrap mast">
+      <a class="signature" href="/#projects" aria-label="Qingyuan Bai’s portfolio">Qingyuan Bai<span>Portfolio</span></a>
+      <nav class="desktop-nav" aria-label="Project navigation">
+        <a href="#stories">Scenes</a>
+        <a href="#film">Film</a>
+        <a href="#project-notes">Process</a>
+        <a href="#search">Search</a>
+      </nav>
+      <button type="button" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="wrap" aria-label="Mobile project navigation" hidden>
+      <a href="#stories">Scenes</a><a href="#film">Film</a><a href="#project-notes">Process</a><a href="#search">Search</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="project-title">
+      <div class="wrap hero-grid">
+        <div class="hero-type">
+          <p class="eyebrow">Media arts capstone</p>
+          <h1 id="project-title">Your Turn</h1>
+          <p class="lede">At a pickup game, everyone seems to know who’s next. Except the player still sitting on the bench.</p>
+          <div class="actions" id="enhanced-actions">
+            <a class="primary" href="#prototype">Try the first scene</a>
+            <a class="text-action" href="#film">Watch the film</a>
+          </div>
+          <noscript><style>#enhanced-actions, .filters { display:none; }</style><div class="actions"><a class="primary" href="prototype/index.html">Open the prototype</a><a class="text-action" href="field-notes.html#film">Watch the film</a></div></noscript>
+        </div>
+        <figure class="hero-art">
+          <picture>
+            <source media="(max-width:600px)" srcset="media/home-court-tall.webp" width="928" height="1160">
+            <img src="media/home-court-wide.webp" width="1440" height="900" fetchpriority="high" alt="Players sit along the sideline, hands resting on their knees. A basketball is tucked against the bench.">
+          </picture>
+          <figcaption><span>PW Basketball Gym, Shenzhen</span><span>Photograph by Qingyuan Bai</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="intent wrap two-col" aria-labelledby="intent-title">
+      <div>
+        <p class="eyebrow">Behind the project</p>
+        <h2 id="intent-title">Who tells the new player it’s their turn?</h2>
+      </div>
+      <div class="body-copy">
+        <p>At the gym in Shenzhen, players signed up through WeChat. I could photograph where they sat. From the pictures alone, I couldn’t tell who was new or who felt left out.</p>
+        <p>That gap stayed with me. I play basketball and League of Legends, and I know the feeling of joining a voice channel halfway through a conversation. I wrote six short scenes for the person who’s just arrived and the teammate who could make room.</p>
+        <a class="text-action" href="#voice">Hear my October recording <span class="time">12 sec</span></a>
+      </div>
+    </section>
+
+    <section class="scenes" id="stories" aria-labelledby="scenes-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow">The working prototype</p><h2 id="scenes-title">Choose a scene.</h2></div>
+          <p>On the court or in the lobby, you get the next line. Choose a gesture, add words if you like, and see where your reply lands.</p>
+        </div>
+        <div class="scene-spread">
+          <figure class="proof">
+            <div class="proof-plate"><a href="prototype/index.html#a-quiet-lobby" aria-label="Open the playable lobby scene"><img loading="lazy" src="media/game-reply-current.webp" width="700" height="876" alt="A saved wave on the prototype’s court. The reply reads, ‘Hey, glad you joined. Want to queue with us?’"></a></div>
+            <figcaption>A reply to “A quiet lobby” in the working prototype.</figcaption>
+          </figure>
+          <div class="collection">
+            <div class="filters" role="group" aria-label="Filter scenes">
+              <button data-group="all" aria-pressed="true" type="button">All scenes</button><button data-group="basketball" aria-pressed="false" type="button">Basketball</button><button data-group="team" aria-pressed="false" type="button">Team games</button>
+            </div>
+            <p id="filter-status" class="sr-only" aria-live="polite"></p>
+            <ul class="story-list">
+              <li data-story-group="basketball"><a href="prototype/index.html#waiting-on-the-sideline"><span>Waiting on the sideline</span><small>A player keeps their jacket on.</small></a></li>
+              <li data-story-group="basketball"><a href="prototype/index.html#the-first-pass"><span>The first pass</span><small>The new teammate drifts back to the corner.</small></a></li>
+              <li data-story-group="basketball"><a href="prototype/index.html#one-more-game"><span>One more game</span><small>The scorekeeper puts down the pencil.</small></a></li>
+              <li data-story-group="team"><a href="prototype/index.html#a-quiet-lobby"><span>A quiet lobby</span><small>A microphone lights up, then goes dark.</small></a></li>
+              <li data-story-group="team"><a href="prototype/index.html#after-the-missed-play"><span>After the missed play</span><small>“My bad. I can sit the next one out.”</small></a></li>
+              <li data-story-group="team"><a href="prototype/index.html#picking-a-role"><span>Picking a role</span><small>There’s one slot left on the team.</small></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process wrap" id="project-notes" aria-labelledby="process-title">
+      <div class="two-col">
+        <div><p class="eyebrow">Process</p><h2 id="process-title">From a shape to an invitation.</h2></div>
+        <div class="body-copy">
+          <p>In my October sketch, a visitor could pick a color and a shape. Looking at a triangle later, how would another player know what it meant? In the finished piece, each mark starts with something you can do. A star means “Invite in.”</p>
+          <p>I built the court in HTML, CSS and JavaScript, with SVG for the lines and gestures. Your browser keeps your words on your device. An invitation link carries the scene and the gesture.</p>
+          <div class="inline-links"><a class="text-action" href="field-notes.html#process">Read the field notes</a><a class="text-action" href="study/index.html">Try the early version</a></div>
+        </div>
+      </div>
+      <figure class="plan">
+        <a href="study/october-project-plan.pdf" aria-label="Read the original project plan as a PDF"><picture>
+          <source media="(max-width:650px)" srcset="media/visitor-flow-mobile.webp" width="590" height="834">
+          <img src="media/visitor-flow.png" width="2130" height="270" alt="The original visitor flow shows three steps. Read a story, leave a response, and see the shared artwork." loading="lazy">
+        </picture></a>
+        <figcaption><span>Visitor flow from my October 28 project plan.</span><a href="study/october-project-plan.pdf">Original PDF</a></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div class="foot-title"><a href="/#projects">Qingyuan Bai</a><p>Media arts portfolio</p></div>
+      <nav aria-label="Project materials"><h3>Project</h3><a href="prototype/index.html">Full prototype</a><a href="#film">Project films</a><a href="#notebook">Field notebook</a><a href="#activity">Project timeline</a><a href="media/courtside-card.pdf">Courtside card</a></nav>
+      <nav aria-label="Visitor tools"><h3>Your court</h3><a href="#marks">Saved marks <span data-mark-count></span></a><a href="#invitations">Invitations</a><a href="#settings">Preferences</a><a href="#help">Help</a></nav>
+      <nav aria-label="Portfolio links"><h3>Portfolio</h3><a href="#about">About the maker</a><a href="/#projects">All projects</a></nav>
+    </div>
+  </footer>
+  <dialog id="project-dialog" aria-labelledby="panel-title">
+    <div class="dialog-top"><button type="button" data-close>Close</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <template id="panel-film">
+  <p class="dialog-kicker">Project film · 24 seconds</p>
+  <h2 id="panel-title" tabindex="-1">The bench</h2>
+  <video class="dialog-media" controls playsinline preload="metadata" width="960" height="720" poster="media/bench-cut/poster.jpg" aria-label="The bench, narrated by Qingyuan Bai">
+    <source src="media/bench-cut/project.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="media/bench-cut/captions.vtt" default>
+    <a href="media/bench-cut/project.mp4">Watch The bench</a>
+  </video>
+  <p>Qingyuan’s photographs from PW Basketball Gym and a screen recording of a visitor making room on an earlier version of the court.</p>
+  <div class="dialog-links"><a href="media/bench-cut/transcript.txt">Read the transcript</a><a href="#walkthrough">Watch the 44-second walkthrough</a></div>
+</template>
+<template id="panel-walkthrough">
+  <p class="dialog-kicker">Process film · 44 seconds</p>
+  <h2 id="panel-title" tabindex="-1">From the pitch to the court</h2>
+  <video class="dialog-media" controls playsinline preload="metadata" width="1280" height="720" poster="media/film/court-still.jpg" aria-label="From the pitch to the court, narrated by Qingyuan Bai">
+    <source src="media/film/project.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="media/film/captions.vtt" default>
+    <a href="media/film/project.mp4">Watch the walkthrough</a>
+  </video>
+  <p>The October recording, the first response diagram and the earlier interface where a visitor could leave a star.</p>
+  <div class="dialog-links"><a href="media/film/transcript.txt">Read the transcript</a><a href="prototype/index.html">Open the current prototype</a></div>
+</template>
+<template id="panel-voice">
+  <p class="dialog-kicker">Qingyuan Bai · October recording · 12 seconds</p>
+  <h2 id="panel-title" tabindex="-1">In my own words</h2>
+  <blockquote>“A website cannot solve loneliness on its own. My goal is smaller: to explore what makes joining a group feel like being welcomed into it.”</blockquote>
+  <audio class="dialog-media" controls preload="metadata" src="media/voice/joining-a-group.mp3" aria-label="Listen to Qingyuan Bai’s original recording"></audio>
+  <div class="dialog-links"><a href="media/voice/joining-a-group.txt">Read the excerpt</a><a href="field-notes.html#pitch">Hear the full October pitch</a></div>
+</template>
+<template id="panel-prototype">
+  <p class="dialog-kicker">Playable scene · Basketball</p>
+  <h2 id="panel-title" tabindex="-1">Waiting on the sideline</h2>
+  <court-invitation></court-invitation>
+  <div class="dialog-links"><a href="prototype/index.html">Open the full prototype</a><a href="#marks">View my marks</a></div>
+</template>
+<template id="panel-about">
+  <p class="dialog-kicker">Media arts capstone · Qingyuan Bai</p>
+  <h2 id="panel-title" tabindex="-1">Why I made Your Turn</h2>
+  <p>Basketball is my favorite sport. I also play League of Legends. In both places you can be on the team list and still be waiting for someone to bring you into the game.</p>
+  <p>I wrote the scenes for newcomers and for the players who already know each other. A player waiting at the gym could try one on their phone. Friends waiting for the next match could send each other a gesture.</p>
+  <p>Concept, field photographs and original recordings by Qingyuan Bai. Web development and film editing with Codex.</p>
+  <div class="dialog-links"><a href="field-notes.html">Read the case study</a><a href="/#projects">See Qingyuan’s portfolio</a></div>
+</template>
+<template id="panel-invitations">
+  <p class="dialog-kicker">The welcome court</p>
+  <h2 id="panel-title" tabindex="-1">Invitations</h2>
+  <p>A friend can open your link and add the gesture to their court. Your written note stays in this browser.</p>
+  <h3>Ready to share</h3><div id="my-invites" class="dialog-list"></div>
+  <h3>Accepted on this device</h3><div id="received-invites" class="dialog-list"></div>
+  <p id="invitation-status" class="sr-only" role="status"></p>
+  <div class="dialog-links"><a href="prototype/index.html#invite/a-quiet-lobby/room">Try a sample invitation</a><a href="#prototype">Leave a welcome</a></div>
+</template>
+<template id="panel-marks">
+  <p class="dialog-kicker">The welcome court</p>
+  <h2 id="panel-title" tabindex="-1">My marks</h2>
+  <p>Open a mark to read your words, change the gesture or remove it from this browser.</p>
+  <div id="saved-marks" class="dialog-list"></div>
+  <div class="dialog-links"><a href="#prototype">Play the sideline scene</a><a href="#invitations">Manage invitations</a></div>
+</template>
+<template id="panel-activity">
+  <p class="dialog-kicker">Project record</p>
+  <h2 id="panel-title" tabindex="-1">Project activity</h2>
+  <ol class="dialog-list">
+    <li><strong>October 28 · First drawing</strong><p>Read a story, choose a color and shape, then see the mark alongside other responses.</p><a href="study/index.html">Step through the early version</a></li>
+    <li><strong>November · PW Basketball Gym</strong><p>Players signed up through WeChat. The field visit started with what happened after they arrived.</p><a href="field-notes.html#process">See the field photographs</a></li>
+    <li><strong>The working prototype</strong><p>The final response starts with a verb. “Invite in” leaves a star on the court.</p><a href="field-notes.html#sketch-title">Compare the early and finished controls</a></li>
+  </ol>
+  <div class="dialog-links"><a href="#notebook">Browse the process notebook</a><a href="#marks">View my marks</a></div>
+</template>
+<template id="panel-notebook">
+  <p class="dialog-kicker">Qingyuan’s process notebook</p>
+  <h2 id="panel-title" tabindex="-1">Notes from the project</h2>
+  <div aria-live="polite" aria-atomic="true"><p id="notebook-count"></p><h3 id="notebook-title"></h3><p id="notebook-text"></p></div>
+  <a id="notebook-source"><img id="notebook-image" class="notebook-image" loading="lazy" alt=""><span id="notebook-caption"></span></a>
+  <div class="notebook-pager"><button type="button" data-note-step="-1">Previous note</button><button type="button" data-note-step="1">Next note</button></div>
+</template>
+<template id="panel-settings">
+  <p class="dialog-kicker">On this device</p>
+  <h2 id="panel-title" tabindex="-1">Preferences</h2>
+  <label class="setting-row"><span><strong>English captions</strong><small>Show captions when a project film opens.</small></span><input type="checkbox" data-option="captions"></label>
+  <label class="setting-row"><span><strong>Reduce motion</strong><small>Skip interface transitions. Your system’s reduced-motion setting also applies.</small></span><input type="checkbox" data-option="reduceMotion"></label>
+  <p id="settings-status" role="status"></p>
+</template>
+<template id="panel-help">
+  <p class="dialog-kicker">Using Your Turn</p>
+  <h2 id="panel-title" tabindex="-1">Help</h2>
+  <h3>How do I leave a mark?</h3><p>Pick a story and choose how you would welcome the next player. In the full prototype, you can add your own words before placing the mark.</p>
+  <h3>Who can read my note?</h3><p>It stays in this browser on this device. An invitation link shares the scene and gesture.</p>
+  <h3>Can I change my response?</h3><p>Open the same story to update it. Select your mark on the court to remove it.</p>
+  <div class="dialog-links"><a href="#prototype">Try the sideline scene</a><a href="#invitations">Manage invitations</a></div>
+</template>
+<template id="panel-search">
+  <p class="dialog-kicker">Project index</p>
+  <h2 id="panel-title" tabindex="-1">Search Your Turn</h2>
+  <form id="project-search" class="project-search" role="search">
+    <label for="site-search">Find a story, film or field note</label>
+    <input id="site-search" type="search" placeholder="Try “basketball” or “October”" autocomplete="off" enterkeyhint="search">
+  </form>
+  <p id="search-summary" class="search-summary" aria-live="polite"></p>
+  <ul id="search-results" class="search-results"></ul>
+</template>
+
+</body>
+</html>

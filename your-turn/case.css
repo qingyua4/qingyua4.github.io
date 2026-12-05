@@ -1,0 +1,143 @@
+/* Field notes uses the same palette and card radius as the project overview.
+   The shared workspace stylesheet supplies the font and navigation rail. */
+.field-case {
+  --case-surface: #fff;
+  --case-paper: #f0f8fc;
+  --case-tint: #eef6fc;
+  --case-ink: #101114;
+  --case-text: #3f4045;
+  --case-muted: #5d6269;
+  --case-line: #dfe8ee;
+  --case-lime: #d2e659;
+  --case-olive: #626d00;
+  --case-blue: #055897;
+  --case-gutter: clamp(.85rem, 1.7vw, 1.6rem);
+  --case-radius: clamp(1.5rem, 3.3vw, 2.375rem);
+  --case-pad: clamp(1.35rem, 3vw, 2.65rem);
+  --case-shadow: 0 .25rem 1.5rem rgba(21,71,110,.045);
+  margin: 0;
+  color: var(--case-ink);
+  background: var(--case-paper);
+  font: 400 1rem/1.55 Inter, "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.field-case *, .field-case *::before, .field-case *::after {box-sizing:border-box}
+.field-case .wrap {width: min(calc(100% - 2 * var(--case-gutter)), 88rem); margin-inline:auto}
+.field-case .wrap :is(h1,h2,p,figure,blockquote) {margin:0}
+.field-case main.wrap {display:grid; gap:var(--case-gutter); outline-offset:-3px}
+.field-case .wrap :is(img,video,picture) {display:block; max-width:100%; height:auto}
+.field-case .wrap a {color:inherit; text-underline-offset:.21em}
+.field-case .wrap :is(h2,.mast-title) {color:var(--case-ink); text-wrap:pretty; font-size:clamp(1.8rem,3vw,3rem); font-weight:600; letter-spacing:-.055em; line-height:1.06}
+.field-case main :is(p,dd) {max-width:66ch}
+.field-case .wrap p + p, .field-case .wrap h2 + p {margin-top:.85rem}
+.field-case .wrap :is(figcaption,.dateline) {color:var(--case-muted); font-size:.86rem; line-height:1.47}
+.field-case .wrap figcaption {padding-top:.65rem}
+.field-case .wrap figure > a {display:block; border-radius:1rem}
+.field-case .wrap :is(a,summary,button,input,video,audio,[tabindex]):focus-visible,
+.field-case > .skip:focus-visible {outline:3px solid #055897; outline-offset:3px; box-shadow:0 0 0 6px #fff}
+.field-case .skip {position:fixed; top:.5rem; left:.6rem; transform:translateY(-170%); z-index:100; color:white; background:#111; padding:.65rem 1rem; border-radius:2rem}
+.field-case .skip:focus {transform:none}
+.field-case .mast {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.7rem; padding:clamp(1.2rem,2.8vw,2.3rem) .25rem}
+.field-case .mast-identity {display:flex; flex-direction:column; align-items:flex-start; gap:.2rem}
+.field-case .mast .mast-title {font-size:clamp(1.75rem,2.7vw,2.4rem); font-weight:700}
+.field-case .mast .home {font-size:.91rem; line-height:1.55; color:var(--case-muted)}
+.field-case .mast nav {display:flex; align-items:center; flex-wrap:wrap; gap:.35rem}
+.field-case .mast nav a,
+.field-case .text-link, .field-case .inline-links a,
+.field-case footer.wrap > a, .field-case .record-copy details > a {display:inline-flex; align-items:center; justify-content:center; gap:.45rem; min-height:44px; padding:.54rem 1rem; border-radius:2rem; line-height:1.3; font-size:.9rem; font-weight:600; text-decoration:none}
+.field-case .mast nav a, .field-case .inline-links a, .field-case .record-copy details > a {background:var(--case-tint); color:var(--case-blue)}
+.field-case .mast nav .back-overview, .field-case .text-link, .field-case footer.wrap > a {color:white; background:#101114}
+.field-case .mast nav a:hover, .field-case .inline-links a:hover, .field-case .text-link:hover, .field-case footer.wrap > a:hover, .field-case .record-copy details > a:hover {background:var(--case-lime); color:#1d2300}
+.field-case :is(.opening,.maker,.film,.sketch,.where,.field-top,.record) {display:grid; align-items:start; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:clamp(1.5rem,3vw,3rem)}
+.field-case .opening {grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:var(--case-gutter); align-items:stretch}
+.field-case :is(.opening,.maker,.film,.sketch,.field-top,.record,.where) > * {min-width:0}
+.field-case :is(.cover,.at-court,.maker,.film,.field,.where,.sketch,.record) {border-radius:var(--case-radius); background:var(--case-surface); box-shadow:var(--case-shadow)}
+.field-case :is(.maker,.film,.field,.sketch,.where,.record,.at-court) {padding:var(--case-pad)}
+.field-case .cover {position:relative; overflow:hidden; min-height:clamp(22rem,31vw,34rem); background:#101c37}
+.field-case .cover-image {position:absolute; inset:0; isolation:isolate; color:white}
+.field-case .cover-image img {width:100%; height:100%; object-fit:cover; object-position:54% 48%}
+.field-case .cover-image::after {content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(6,16,29,.91) 0%,rgba(4,13,26,.35) 39%,transparent 65%); pointer-events:none}
+.field-case .cover-type {position:absolute; z-index:1; inset:auto var(--case-pad) 3.5rem}
+.field-case .cover-type p {display:inline-block; padding:.34rem .7rem; font-size:.81rem; font-weight:600; color:#fff; background:rgba(2,17,29,.82); border-radius:2rem}
+.field-case .cover-type h1 {margin:.5rem 0 0; font-size:clamp(3.6rem,7vw,7.2rem); line-height:.94; font-weight:700; letter-spacing:-.073em}
+.field-case .wrap .cover > figcaption {position:absolute; right:var(--case-pad); bottom:1.1rem; left:var(--case-pad); color:#eef5fd; font-size:.8rem; line-height:1.35; max-width:40rem}
+.field-case .at-court {display:flex; align-items:center; background:linear-gradient(155deg,#e3f4ff,#d8edfc); padding:clamp(1.25rem,3vw,2.5rem)}
+.field-case .at-court court-invitation {width:100%; color:var(--case-ink)}
+.field-case court-invitation :is(.ci-caption,.ci-detail) {font-family:inherit; color:#3f5868}
+.field-case court-invitation .ci-caption {margin-bottom:.7rem; color:var(--case-blue); font-size:.8rem; font-weight:650}
+.field-case court-invitation .ci-scene {font:500 clamp(1.12rem,1.55vw,1.5rem)/1.4 Inter,system-ui,sans-serif; letter-spacing:-.03em; margin-bottom:1.25rem}
+.field-case court-invitation .ci-rows {display:grid; gap:.45rem; border:0}
+.field-case court-invitation .ci-choice {font-family:inherit; font-size:.94rem; font-weight:500; background:#fff; border:1px solid #d4e5ee; border-radius:.95rem; min-height:3.15rem; padding:.45rem .75rem; transition:background-color .15s}
+.field-case court-invitation .ci-choice:hover {background:#f8ffda}
+.field-case court-invitation .ci-result {border-top:1px solid #a7bfce}
+.field-case court-invitation .ci-court {border-radius:.7rem}
+.field-case court-invitation .ci-open {padding:.55rem .9rem; border-radius:2rem; background:var(--case-lime); color:#192000; text-decoration:none}
+.field-case .maker {grid-template-columns:minmax(0,1.4fr) minmax(17rem,.7fr); align-items:center}
+.field-case .maker-copy h2 {max-width:24ch}
+.field-case .voice {background:var(--case-tint); padding:clamp(1.1rem,2.3vw,1.65rem); border-radius:1.55rem; width:100%}
+.field-case .voice-id {display:flex; align-items:center; gap:.7rem; margin-bottom:.75rem}
+.field-case .voice-id img {width:3rem; height:3rem; object-fit:cover; border-radius:50%; border:2px solid #94a103; padding:2px; background:white}
+.field-case .voice-id :is(b,span) {display:block}
+.field-case .voice-id span {font-size:.82rem; color:var(--case-muted)}
+.field-case audio {display:block; width:100%; min-width:0; max-width:30rem}
+.field-case .wrap summary {min-height:44px; align-content:center; padding:.45rem 0; cursor:pointer; font-size:.9rem; font-weight:600}
+.field-case .voice blockquote {padding:.4rem 0 0; font-size:1rem}
+.field-case .spread {grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr); align-items:center}
+.field-case .wrap .dateline {display:inline-block; font-size:.79rem; color:var(--case-blue); background:var(--case-tint); font-weight:650; border-radius:2rem; padding:.34rem .78rem; margin-bottom:.85rem}
+.field-case .text-link {margin-top:1.1rem}
+.field-case .cuts video {width:100%; border-radius:1.15rem; aspect-ratio:16/9; background:#121918}
+.field-case .cuts .bench-cut {aspect-ratio:4/3}
+.field-case .split-caption {display:flex; align-items:baseline; justify-content:space-between; gap:1rem}
+.field-case .split-caption a,.field-case .earlier-film > a {display:inline-flex; min-height:32px; align-items:center; color:var(--case-blue)}
+.field-case .earlier-film {margin-top:.6rem; padding-top:.3rem; border-top:1px solid var(--case-line)}
+.field-case .field-top blockquote {margin:.95rem 0; border-left:.28rem solid #95a000; padding-left:1rem; color:#536000; font-size:clamp(1.35rem,2.05vw,2rem); font-weight:550; letter-spacing:-.035em; line-height:1.25}
+.field-case .wrap .gathering {margin-top:1.4rem}
+.field-case .gathering img {width:100%; border-radius:1.25rem}
+.field-case .inline-links {display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; margin-top:1rem}
+.field-case .workprints {display:grid; gap:1.5rem}
+.field-case .workprints figure > a {padding:.55rem; background:white; border:1px solid var(--case-line)}
+.field-case .workprints img {width:100%; border-radius:.65rem}
+.field-case .pair {display:grid; gap:clamp(.7rem,1.6vw,1.35rem); grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+.field-case .pair img {border-radius:1rem; border:1px solid var(--case-line)}
+.field-case .record {grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr)}
+.field-case .record-copy details {padding-top:.55rem; border-top:1px solid var(--case-line); margin-top:1rem}
+.field-case footer.wrap {margin-block:var(--case-gutter); display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem .4rem}
+.field-case footer.wrap p {color:var(--case-muted); font-size:.88rem; max-width:55ch; margin-top:.2rem}
+@media(max-width:1000px){
+  .field-case .opening {grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+  .field-case .cover {min-height:25rem}
+  .field-case .spread,.field-case .field-top {grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+}
+@media(max-width:820px){
+  .field-case :is(.opening,.maker,.spread,.field-top,.record) {grid-template-columns:1fr}
+  .field-case .cover {min-height:0; aspect-ratio:1.8}
+  .field-case .voice {max-width:34rem}
+  .field-case .field-top {gap:1rem}
+  .field-case .cover-type {bottom:3.3rem}
+  .field-case .pair {max-width:40rem}
+}
+@media(max-width:720px){
+  .field-case .workprints {grid-template-columns:1fr 1fr; gap:.7rem}
+  .field-case .workprints figure {min-width:0}
+}
+@media(max-width:520px){
+  .field-case .mast {align-items:flex-start; padding-block:1rem .75rem}
+  .field-case .mast nav {width:100%}
+  .field-case .mast nav a {padding-inline:.8rem; font-size:.83rem}
+  .field-case .cover {aspect-ratio:1.25}
+  .field-case .cover-type {bottom:4.1rem}
+  .field-case .cover-type h1 {font-size:clamp(3.25rem,15vw,4.8rem)}
+  .field-case .cover-type p {font-size:.73rem}
+  .field-case .wrap .cover > figcaption {font-size:.74rem}
+  .field-case .split-caption,.field-case footer.wrap {display:block}
+  .field-case footer.wrap > a {margin-top:.8rem}
+  .field-case .workprints {grid-template-columns:1fr}
+  .field-case .workprints img {max-width:21rem; margin:auto}
+  .field-case .workprints figure:nth-child(2) img {max-width:17rem}
+  .field-case .pair {grid-template-columns:minmax(0,1fr); max-width:21rem}
+}
+@media(prefers-reduced-motion:reduce){.field-case court-invitation .ci-choice{transition:none}}
+@media(forced-colors:active){
+  .field-case :is(.cover,.at-court,.maker,.film,.field,.sketch,.where,.record) {border:1px solid CanvasText}
+  .field-case .cover-type,.field-case .wrap .cover > figcaption {background:Canvas;color:CanvasText}
+}

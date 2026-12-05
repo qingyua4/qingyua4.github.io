@@ -1,0 +1,110 @@
+court-invitation {
+  display: block;
+  min-width: 0;
+  color: #21241f;
+}
+court-invitation .ci-caption {
+  margin: 0 0 .85rem;
+  font: 500 .81rem/1.4 Inter, "Segoe UI", system-ui, sans-serif;
+  color: #515650;
+}
+court-invitation .ci-scene {
+  margin: 0 0 1.4rem;
+  font: 400 clamp(1.18rem, 1.6vw, 1.44rem)/1.42 Inter, "Segoe UI", system-ui, sans-serif;
+}
+court-invitation .ci-choices {
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  border: 0;
+}
+court-invitation .ci-choices legend,
+court-invitation .ci-after {
+  padding: 0;
+  margin: 0 0 .7rem;
+  font: 650 1rem/1.4 Inter, "Segoe UI", system-ui, sans-serif;
+}
+court-invitation .ci-rows {
+  border-block-start: 1px solid #a8aaa0;
+}
+court-invitation .ci-choice {
+  inline-size: 100%;
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-block-end: 1px solid #c4c7bd;
+  border-radius: 0;
+  text-align: start;
+  padding: .65rem .1rem;
+  cursor: pointer;
+  font: 500 .99rem/1.45 Inter, "Segoe UI", system-ui, sans-serif;
+}
+court-invitation .ci-choice:hover { background: #272c2010; }
+court-invitation .ci-glyph {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 30px;
+  block-size: 30px;
+  border-radius: 50%;
+  background: #102e46;
+}
+court-invitation [data-gesture="wave"] { color: #92cfb6; }
+court-invitation [data-gesture="invite"] { color: #ffe09b; }
+court-invitation [data-gesture="room"] { color: #ffb2b7; }
+court-invitation .ci-result {
+  border-top: 1px solid #acb0a5;
+  padding-block: 1rem .65rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+court-invitation .ci-court {
+  display: block;
+  width: min(33%, 130px);
+  flex: none;
+  background: linear-gradient(103deg,#104369,#165e82 55%,#0b476c);
+  border-radius: .65rem;
+  color: #81c9d8;
+}
+court-invitation .ci-after { margin: 0 0 .25rem; }
+court-invitation .ci-detail {
+  margin: .4rem 0 0;
+  color: #4f554d;
+  font: 400 .88rem/1.5 Inter, "Segoe UI", system-ui, sans-serif;
+}
+court-invitation .ci-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.15rem;
+}
+court-invitation .ci-open,
+court-invitation .ci-change {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: .25rem 0;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  background: none;
+  font: 500 .9rem/1.4 Inter, "Segoe UI", system-ui, sans-serif;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+court-invitation .ci-change { color: #4f554d; }
+court-invitation :is(button,a,.ci-after):focus-visible {
+  outline: 2px solid #15598a;
+  outline-offset: 2px;
+}
+@media (forced-colors: active) {
+  court-invitation .ci-glyph { border: 1px solid ButtonText; }
+  court-invitation .ci-choice { border-block-end: 1px solid ButtonText; }
+}

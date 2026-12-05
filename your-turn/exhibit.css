@@ -1,0 +1,17 @@
+.film-description{margin-top:.6rem;color:var(--paper);max-width:70ch}
+.film-description summary{cursor:pointer;min-height:2.75rem;align-content:center;text-decoration:underline;text-underline-offset:.22em}
+.film-description p{margin-top:.4rem;font-size:1rem}
+.pass-it-on{display:flex;justify-content:space-between;align-items:center;gap:2rem;border-top:1px solid #73897c;margin-top:clamp(2.5rem,5vw,5rem);padding-top:2rem}
+.pass-it-on h3{font-size:clamp(1.8rem,3vw,3rem)}
+.pass-it-on p{max-width:62ch}
+.pass-it-on .button{flex-shrink:0}
+.courtside-entry{display:grid;grid-template-columns:minmax(12rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:center;padding:clamp(1.3rem,3vw,3rem);background:#e5eadd;margin:1.2rem 0 2.5rem}
+.card-preview{display:block}
+.card-preview img{width:100%;height:auto;box-shadow:0 4px 16px #192b261c}
+.courtside-entry p{max-width:58ch}
+.courtside-entry div>a{display:inline-block;margin-top:1rem;min-height:2.75rem;align-content:center;font-weight:600}
+.evolution{margin:.3rem 0 clamp(2rem,4vw,4rem)}
+.evolution img{width:100%;height:auto}
+.evolution figcaption{max-width:80ch}
+@media(max-width:800px){.pass-it-on{align-items:flex-start;flex-direction:column;gap:1.2rem}.evolution picture{display:block;max-width:28rem;margin-inline:auto}}
+@media(max-width:600px){.courtside-entry{display:flex;flex-direction:column-reverse;align-items:flex-start}.card-preview{width:min(100%,22rem);align-self:center}}
